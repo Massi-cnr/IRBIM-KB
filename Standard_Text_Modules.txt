@@ -1,0 +1,10 @@
+STANDARD TEXT MODULES
+
+1. Descrizione istituto
+2. Descrizione team
+3. Capacity of participants
+4. Ruolo IRBIM
+5. Open Science
+6. Data Management
+7. Gender Dimension
+8. SSH Integration

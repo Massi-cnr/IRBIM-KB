@@ -1,0 +1,44 @@
+HORIZON EUROPE – PROGRAMME GUIDE (SINTESI OPERATIVA)
+
+VERSIONE: Modello di sintesi non ufficiale, destinato all’uso interno del Grant Office CNR–IRBIM.
+
+1. STRUTTURA GENERALE DI HORIZON EUROPE
+- Excellent Science (ERC, MSCA, Research Infrastructures)
+- Global Challenges (Cluster, Missions)
+- Innovative Europe (EIC, Innovation Ecosystems)
+
+2. STRUTTURA DELLE CALL
+- Obiettivi, Expected Outcomes, Impacts, Scope
+
+3. REGOLE DI PARTECIPAZIONE
+- Minimo 3 entità per RIA/IA, 1 per CSA
+
+4. ELEMENTI OBBLIGATORI
+- Open Science, DMP, Gender, SSH, Ethics, DEC
+
+5. CRITERI DI VALUTAZIONE
+- Excellence, Impact, Implementation (punteggio 0–5)
+
+6. OPEN SCIENCE
+- FAIR data, accesso aperto
+
+7. GENDER
+- GEP obbligatorio, gender dimension
+
+8. SSH
+- Coinvolgimento discipline sociali/umanistiche
+
+9. ETHICS
+- GDPR, Ethics self-assessment
+
+10. DEC
+- Dissemination, Exploitation, Communication
+
+11. IMPLEMENTATION
+- WP, Deliverable, Risks, Gantt
+
+12. BUDGET
+- Costi diretti + 25% overhead
+
+13. CONSIGLI
+- Rispondere letteralmente agli expected outcomes
